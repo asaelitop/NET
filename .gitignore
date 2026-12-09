@@ -1,0 +1,9 @@
+dist/
+node_modules/
+assets/photos/photos.json
+assets/photos/.converted-*.jpg
+assets/photos/_converted-*.jpg
+assets/photos/_thumb-*.jpg
+assets/photos/bolo-fest-cdmx.jpg
+assets/photos/llegada-de-otis.jpg
+assets/photos/xantolo-huejutla.jpg
